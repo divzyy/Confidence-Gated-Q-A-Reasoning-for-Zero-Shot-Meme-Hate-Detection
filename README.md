@@ -174,7 +174,3 @@ sbatch Jobs/job_initial_prediction_qwen.sh
 - `Step2_qwen3_ablation_summary.json`: all ablation runs, ranked
 - `Step3_final_results/tables/`: CSV and LaTeX tables
 - `Step3_final_results/plots/`: initial vs. best comparison and threshold vs. accuracy plots
-
-## Team
-
-Group project for the NLP course at Leiden University by Divyanshi Singh, Nallathambi Vethiappan, Deepak Somesh K J and Benard Wanyande.
