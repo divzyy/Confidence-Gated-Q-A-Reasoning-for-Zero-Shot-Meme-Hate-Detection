@@ -1,0 +1,16 @@
+torch
+torchvision
+transformers>=4.45.0
+accelerate>=0.30.0
+datasets
+jsonlines
+pillow
+scikit-learn
+numpy
+sentencepiece
+protobuf
+qwen-vl-utils
+tiktoken
+einops
+matplotlib
+pandas
